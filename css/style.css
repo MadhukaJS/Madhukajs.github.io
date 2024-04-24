@@ -248,7 +248,7 @@ a:focus {
     margin-bottom: 45px;
     padding: 120px 0 0 0;
     overflow: hidden;
-    background: linear-gradient(rgba(58, 57, 55, 0.95), rgba(145, 2, 2, 0.95)), url(../img/hero-bg.jpg);
+    background: linear-gradient(rgba(100, 75, 75, 0.95), rgba(235, 4, 4, 0.95)), url(../img/hero-bg.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
