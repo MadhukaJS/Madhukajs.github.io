@@ -248,7 +248,7 @@ a:focus {
     margin-bottom: 45px;
     padding: 120px 0 0 0;
     overflow: hidden;
-    background: linear-gradient(rgba(58, 57, 55, 0.95), rgba(167, 11, 11, 0.95)), url(../img/hero-bg.jpg);
+    background: linear-gradient(rgba(58, 57, 55, 0.95), rgba(145, 2, 2, 0.95)), url(../img/hero-bg.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -487,7 +487,7 @@ a:focus {
 
 .about .about-img {
     position: relative;
-    height: 100%;
+    height: 0%;
 }
 
 .about .about-img img {
@@ -1306,7 +1306,7 @@ a:focus {
     position: relative;
     width: 100%;
     margin: 45px 0;
-    background: #EF233C;
+    background: #f4dfe3;
 }
 
 .contact .container-fluid {
@@ -1317,7 +1317,7 @@ a:focus {
 .contact .contact-form {
     position: relative;
     padding: 90px 0 90px 45px;
-    background: #EF233C;
+    background: #f4dfe3;
 }
 
 .contact .contact-form input {
